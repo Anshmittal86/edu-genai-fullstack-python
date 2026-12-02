@@ -1,17 +1,17 @@
 # Type hint :- It is a way to specify the expected data type of a variable, function parameter, or return value in Python. It helps improve code readability and allows for better static analysis and error checking.
 
 # Python Don't enforce the type of the variable
- 
+
 from typing import List, Dict, Tuple, Optional, Literal, TypedDict, Callable, TypeAlias, NoReturn
 
 def add(a: int, b: int) -> int:
     return a + b
 
-result = add(12, 23)
+result = add(10, 20)
 print(result)
 
 # Why we need this
-# - Team Memeber
+# - Team Member
 # - Editor
 # - You 
 
@@ -20,6 +20,7 @@ print(result)
 
 # uv run file_name
 # uv run mypy file_name
+# python file_name
 
 # Typing Types
 
